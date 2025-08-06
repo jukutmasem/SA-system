@@ -1,0 +1,21 @@
+{
+    "name": "Y'umah Kadek",
+    "short_name": "Kasir App",
+    "description": "Aplikasi Kasir untuk Y'umah Kadek",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#3498db",
+    "icons": [
+        {
+            "src": "unnamed.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "unnamed.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
